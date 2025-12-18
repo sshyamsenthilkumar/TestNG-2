@@ -1,0 +1,51 @@
+   testNG 2
+
+1,  Difference between @DataProvider and @Parameters
+
+     @dataprovider;
+          * Supplies multiple sets of data to a test method
+          * Defined in Java code
+          * Multiple rows of data
+          * Test runs multiple times
+
+     @parameter;
+          * Supplies single set of data from XML
+          * Defined in testng.xml
+          * One value per parameter
+          * Test runs once
+
+_______________ X ________________
+
+2, 
+
+package Assignmentfiles;
+
+import org.testng.annotations.Test;
+
+public class priorityset {
+
+    @Test(priority = 1, groups = {"Sanity"})
+    public void loginTest() {
+        System.out.println("Sanity Test - Login");
+    }
+
+    @Test(priority = 2, groups = {"Regression"})
+    public void addToCartTest() {
+        System.out.println("Regression Test - Add to Cart");
+    }
+
+    @Test(priority = 3, groups = {"Regression"})
+    public void removeFromCartTest() {
+        System.out.println("Regression Test - Remove from Cart");
+    }
+
+    @Test(priority = 4, groups = {"EndToEnd"})
+    public void checkoutTest() {
+        System.out.println("EndToEnd Test - Checkout");
+    }
+
+    @Test(priority = 5, groups = {"EndToEnd"})
+    public void logoutTest() {
+        System.out.println("EndToEnd Test - Logout");
+    }
+}
